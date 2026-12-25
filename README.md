@@ -37,3 +37,11 @@ A web application for managing and tracking daily expenses.
 
 - LinkedIn: https://www.linkedin.com/in/bhavana-b-a-21a95a37a/
 - GitHub: https://github.com/bhavana153-ba
+
+
+## 🛠️ Languages & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,react,ts,linux,git,github,vscode" />
+</p>
+
