@@ -19,14 +19,14 @@
 
 - **Languages:** C, C++, Java, SQL
 - **Frontend:** HTML, CSS, JavaScript, React.js, TypeScript
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub, VS Code, Linux
 - **Operating Systems:** Linux, RHEL
 - **Interests:** AI and Machine Learning
 
 ## 🚀 Projects
 
 ### Neo Skin
-AI-powered skin and hair analysis platform.
+AI-powered skin analysis platform.
 
 [View Repository](https://github.com/bhavana153-ba/NeoSkin)
 
