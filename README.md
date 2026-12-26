@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  🌐 **Explore My Portfolio:**  
+  🌐 Explore My Portfolio:  
   <a href="https://bhavana-portfolio-3rc.pages.dev/">Bhavana B A – Personal Portfolio</a>
 </p>
 
